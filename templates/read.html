@@ -1,0 +1,36 @@
+{% load static %}
+<!--<!DOCTYPE html>-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="{% static 'css/read.css' %}">
+</head>
+<body>
+    <table class="employee-table">
+    <thead>
+        <tr>
+            <th>Firstname</th>
+            <th>Lastname</th>
+            <th>Department</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody>
+    {% for i in ob %}
+        <tr>
+            <td>{{ i.firstname }}</td>
+            <td>{{ i.lastname }}</td>
+            <td>{{ i.department }}</td>
+            <td>
+                <a class="btn update-btn" href="{% url 'update' i.id %}">Update</a>
+                <a class="btn delete-btn" href="{% url 'delete' i.id %}">Delete</a>
+            </td>
+
+        </tr>
+    {% endfor %}
+    </tbody>
+</table>
+</body>
+</html>

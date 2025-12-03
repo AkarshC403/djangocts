@@ -1,0 +1,32 @@
+{% load static %}
+<!--<!DOCTYPE html>-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Update User Details</title>
+    <link rel="stylesheet" href="{% static 'css/update.css' %}">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Update User Details</h2>
+
+        <form action="{% url 'update' ob.id %}" method="post" class="update-form">
+            {% csrf_token %}
+            <label for="firstname">First Name</label>
+            <input type="text" id="firstname" name="firstname" placeholder="Enter first name" value="{{ ob.firstname }}" required>
+
+            <label for="lastname">Last Name</label>
+            <input type="text" id="lastname" name="lastname" placeholder="Enter last name" value="{{ ob.lastname }}" required>
+
+            <label for="department">Department</label>
+            <input type="text" id="department" name="department" placeholder="Enter department" value="{{ ob.department }}" required>
+
+            <button type="submit" class="btn">Update</button>
+            <button href="{% url 'read' %}" class="btn">Cancel</button>
+        </form>
+    </div>
+
+</body>
+</html>

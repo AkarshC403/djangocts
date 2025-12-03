@@ -1,0 +1,25 @@
+*{
+padding:0px;
+margin:0px
+}
+body{
+background-color:violet;
+}
+h1{
+text-align:center;}
+div{
+margin:100px 100px ;
+padding:20px;
+background-color:pink;
+}
+.inp{
+margin:20px;
+padding:10px;
+width:400px;
+}
+
+#sub{
+width:100px;
+background-color:blue;
+margin-left:320px;
+}

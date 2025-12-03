@@ -1,0 +1,48 @@
+{% load static %}
+<!--<!DOCTYPE html>-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Website</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" >
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">MySite</div>
+        <nav>
+            <a href="{% url 'home' %}">Home</a>
+            <a href="{% url 'register' %}">Register</a>
+            <a href="{% url 'read' %}">Students</a>
+            <a href="{% url 'read1' %}">Filter</a>
+            <a href="{% url 'read2' %}">get by id</a>
+            <a href="{% url 'about' %}">About</a>
+            <a href="{% url 'services' %}">Services</a>
+            <a href="{% url 'contact' %}">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Welcome to My Website</h1>
+        <p>Your tagline or short description goes here.</p>
+        <button>Get Started</button>
+    </section>
+
+    <!-- Content Section -->
+    <section class="content">
+        <h2>About Us</h2>
+        <p>
+            This is a sample index page layout. Customize it however you like.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 MySite — All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
